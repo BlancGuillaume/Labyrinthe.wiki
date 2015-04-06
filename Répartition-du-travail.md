@@ -3,10 +3,11 @@
 - Structure Sommet      ===> Un sommet contient une case,  un prédécesseur et au max 4 successeurs
 - Structure Element     ===> Contient un sommet et l'adresse de l'élément suivant 
 - Structure File        ===> L'adresse de la tête et de la queue de file (ce sont des éléments)
-- Structure Labyrinthe  ===> Structure pivot du projet : - contient la matrice (le labyrinthe)
-                                                         - la case (coordonnee) de départ et d'arrivée
-                                                         - le graphe construit a partir du labyrinthe
-                                                         - le nbre de ligne et de col du labyrinthe
+- Structure Labyrinthe  ===> Structure pivot du projet : 
+contient la matrice (le labyrinthe)
+la case (coordonnee) de départ et d'arrivée
+le graphe construit a partir du labyrinthe
+le nbre de ligne et de col du labyrinthe
 
 Méthodes liées aux files :
 - initialiseFile
